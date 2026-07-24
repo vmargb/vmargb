@@ -1,6 +1,6 @@
 <div align="center">
   <h1>vmargb</h1>
-  <img src="home4.gif" alt="Animated header" />
+  <img src="home.gif" alt="Animated header" />
   <p>
     <em>CS & AI grad • I write packages for fun • Open-source</em>
   </p>
