@@ -5,9 +5,9 @@
     <em>CS & AI grad • I write packages for fun • Open-source</em>
   </p>
   <p>
-    <strong>Learning:</strong> Haskell, Rust, Go •
+    <strong>Learning:</strong> Ocaml, Rust, Go •
     <strong>Editor:</strong> Emacs (w/ Evil) •
-    <strong>Interests:</strong> FP, Creative Coding
+    <strong>Interests:</strong> FP, Creative Coding, Electronics
   </p>
 </div>
 
