@@ -1,19 +1,20 @@
 <div align="center">
   <h1>vmargb</h1>
   <img src="home.gif" alt="Animated header" />
+  <p></p>
   <p>
-    <em>CS & AI grad • I write packages for fun • Open-source</em>
+    <em>CS & AI grad • I write packages and TUI's for fun • Open-source</em>
   </p>
   <p>
     <strong>Learning:</strong> Ocaml, Rust, Go •
     <strong>Editor:</strong> Emacs (w/ Evil) •
-    <strong>Interests:</strong> FP, Creative Coding, Electronics
+    <strong>Other Interests:</strong> FP, Creative Coding, Electronics
   </p>
 </div>
 
 ---
 
-## Packages / Plugins
+## Some of my Packages / Plugins
 
 - **[arrow.el](https://github.com/vmargb/arrow.el)** – Seamless unified bookmarking system for Emacs, inspired by arrow.nvim.
 - **[project-x](https://github.com/vmargb/project-x)** – Persist and restore Emacs project.el sessions in memory with tab isolation.
@@ -29,26 +30,23 @@
 ## Other Projects
 
 ### [Parts of Speech](https://github.com/vmargb/parts-of-speech)
-> Non-linear voice recording app written in **Rust** that lets you record takes in controllable segments.
+> Non-linear voice recording app written in **Rust** that lets you record your takes in controllable segments.
 
-<!--
-<div align="center">
-  <img src="pos.png" alt="Parts of Speech preview" width="400" />
-</div>-->
 
 ### [Myoso](https://github.com/vmargb/Myoso)
 > TUI spaced-repetition flashcard app with a **new** *step-by-step* problem solving approach, a unique alternative to Anki.
-<!--
-<div align="center">
-  <img src="myoso.png" alt="Myoso preview" width="400" />
-</div>-->
+
+
+### [Henle](https://github.com/vmargb/henle)
+> An experimental sentence-mining TUI app designed around an old language-learning technique.
+
 
 ---
 
 ## Dotfiles & Configs
 
 ### 🐧 [NixOS Config](https://github.com/vmargb/nixos-config)
-> Dendritic NixOS configuration using Flakes and Home Manager.
+> Dendritic NixOS configuration with Flakes and Home Manager.
 
 ---
 
