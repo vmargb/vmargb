@@ -17,10 +17,11 @@
 ## Some of my Packages / Plugins
 
 - **[arrow.el](https://github.com/vmargb/arrow.el)** – Seamless unified bookmarking system for Emacs, inspired by arrow.nvim.
-- **[project-x](https://github.com/vmargb/project-x)** – Persist and restore Emacs project.el sessions in memory with tab isolation.
-- **[resurface.el](https://github.com/vmargb/leitner.el)** – Resurface your Org-mode notes inside Emacs using the Leitner box system.
-- **[region-pin](https://github.com/vmargb/region-pin)** - Compact code snippets pinned at the top of your window.
-- **[atlas.el](https://github.com/vmargb/atlas)** - Fast insertion and retrieval workflow for your navigating your org notes.
+- **[project-x](https://github.com/vmargb/project-x)** – Extends `project.el` to persist and restore Emacs sessions in memory.
+- **[region-pin](https://github.com/vmargb/region-pin)** - Compact contextual code snippets pinned at the top of your window.
+- **[honeypie](https://github.com/vmargb/honeypie)** - A warm light-first colourscheme for Emacs inspired by CRT displays.
+- **[resurface.el](https://github.com/vmargb/leitner.el)** – Reread your Org/Markdown notes efficiently + Incremental-reading mode.
+- **[atlas.el](https://github.com/vmargb/atlas)** - Fast insertion and retrieval workflow for navigating your org notes.
 - **[Elline](https://github.com/vmargb/elline)** – Minimal and fast, highly optimized status line for Emacs.
 - **[funcy.nvim](https://github.com/vmargb/funcy.nvim)** – Auto-generate function/class declarations in Neovim using LSP + regex.
 - **[Lookahead](https://github.com/vmargb/lookahead)** – Firefox extension for quick searching & link switching.
@@ -46,7 +47,7 @@
 ## Dotfiles & Configs
 
 ### 🐧 [NixOS Config](https://github.com/vmargb/nixos-config)
-> Dendritic NixOS configuration with Flakes and Home Manager.
+> My NixOS configuration and dotfiles. Emacs, Neovim and the rest...
 
 ---
 
