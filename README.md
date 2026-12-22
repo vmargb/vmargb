@@ -32,7 +32,6 @@
 
 - **[Parts of Speech](https://github.com/vmargb/parts-of-speech)** - A rapid, chunk-based, non-linear voiceover workflow app designed to eliminate tedious post-production editing.
 - **[Myoso](https://github.com/vmargb/Myoso)** - TUI spaced-repetition flashcard app that uses *step-by-step* retrieval for long reasoning problems, a unique alternative to Anki.
-- **[Henle](https://github.com/vmargb/henle)** - An experimental sentence-mining TUI app designed around an old language-learning technique.
 
 
 ---
